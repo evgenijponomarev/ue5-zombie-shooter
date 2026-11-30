@@ -1,0 +1,15 @@
+# Кэш, сборка и локальные данные Unreal
+DerivedDataCache/
+Intermediate/
+Saved/
+Binaries/
+
+# Локальные настройки Codex и macOS
+/.codex/
+.DS_Store
+
+# Файлы IDE, генерируемые Unreal
+.vs/
+*.sln
+*.xcodeproj/
+*.xcworkspace/
